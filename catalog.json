@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Mutual Non-Disclosure Agreement",
+    "description": "Common Paper standard Mutual NDA, created by a committee of over 40 attorneys representing technology vendors, procurement teams, boutique firms, and Big Law. Free to use and modify under CC BY 4.0.",
+    "filename": "Mutual-NDA.md"
+  },
+  {
+    "name": "Mutual NDA Cover Page",
+    "description": "Cover page template for the Common Paper Mutual NDA. Fill in the bracketed fields and sign with your counterparty to complete the executed agreement.",
+    "filename": "Mutual-NDA-coverpage.md"
+  },
+  {
+    "name": "Cloud Service Agreement",
+    "description": "Common Paper standard Cloud Service Agreement (CSA) for selling and buying cloud software and SaaS products, created by a committee of over 40 attorneys. Free to use and modify under CC BY 4.0.",
+    "filename": "CSA.md"
+  },
+  {
+    "name": "Design Partner Agreement",
+    "description": "Common Paper standard Design Partner Agreement for early-stage product partnerships, created by a committee of over 40 attorneys. Free to use and modify under CC BY 4.0.",
+    "filename": "design-partner-agreement.md"
+  },
+  {
+    "name": "Service Level Agreement",
+    "description": "Common Paper standard Service Level Agreement (SLA), designed to be used alongside the Common Paper Cloud Service Agreement. Defines uptime commitments and remedies. Free to use and modify under CC BY 4.0.",
+    "filename": "sla.md"
+  },
+  {
+    "name": "Professional Services Agreement",
+    "description": "Common Paper standard Professional Services Agreement (PSA) for engagements involving SOW-based deliverables and consulting work, created by a committee of over 40 attorneys. Free to use and modify under CC BY 4.0.",
+    "filename": "psa.md"
+  },
+  {
+    "name": "Data Processing Agreement",
+    "description": "Common Paper standard Data Processing Agreement (DPA) governing the processing of personal data on behalf of a controller, created by a committee of over 40 attorneys. Free to use and modify under CC BY 4.0.",
+    "filename": "DPA.md"
+  },
+  {
+    "name": "Software License Agreement",
+    "description": "Common Paper standard Software License Agreement for licensing software to customers, created by a committee of over 40 attorneys. Free to use and modify under CC BY 4.0.",
+    "filename": "Software-License-Agreement.md"
+  },
+  {
+    "name": "Partnership Agreement",
+    "description": "Common Paper standard Partnership Agreement for formalising business partnerships, created by a committee of over 40 attorneys. Free to use and modify under CC BY 4.0.",
+    "filename": "Partnership-Agreement.md"
+  },
+  {
+    "name": "Pilot Agreement",
+    "description": "Common Paper standard Pilot Agreement for short-term trials or evaluations before committing to a full commercial contract such as a CSA or Software License Agreement. Free to use and modify under CC BY 4.0.",
+    "filename": "Pilot-Agreement.md"
+  },
+  {
+    "name": "Business Associate Agreement",
+    "description": "Common Paper standard Business Associate Agreement (BAA) for HIPAA-compliant relationships between covered entities and business associates, created by a committee of over 40 attorneys. Free to use and modify under CC BY 4.0.",
+    "filename": "BAA.md"
+  },
+  {
+    "name": "AI Addendum",
+    "description": "Common Paper standard AI Addendum providing supplemental terms governing the use of AI features and services, created by a committee of over 40 attorneys. Free to use and modify under CC BY 4.0.",
+    "filename": "AI-Addendum.md"
+  }
+]
