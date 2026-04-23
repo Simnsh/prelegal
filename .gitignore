@@ -1,0 +1,70 @@
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# mypy / ruff / pyright
+.mypy_cache/
+.ruff_cache/
+pyrightconfig.json
+
+# ── FastAPI / Uvicorn ────────────────────────────────────────────────────────
+*.pid
+
+# ── Next.js ─────────────────────────────────────────────────────────────────
+.next/
+out/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+
+# Next.js build output
+.vercel
+
+# ── General web / JS ─────────────────────────────────────────────────────────
+*.local
+.cache/
+.parcel-cache/
+
+# ── OS & editors ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Secrets & credentials ────────────────────────────────────────────────────
+*.pem
+*.key
+*.cert
+secrets/
+
+# ── Database / migrations artifacts ──────────────────────────────────────────
+*.sqlite3
+*.db
+alembic/versions/__pycache__/
+
+# ── Docker ───────────────────────────────────────────────────────────────────
+*.log
