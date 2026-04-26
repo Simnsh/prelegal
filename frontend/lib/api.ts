@@ -48,3 +48,40 @@ export async function signIn(email: string, password: string): Promise<TokenResp
     body: JSON.stringify({ email, password }),
   });
 }
+
+export interface ChatMessage {
+  role: 'user' | 'assistant';
+  content: string;
+}
+
+export interface NDAFields {
+  purpose?: string | null;
+  effectiveDate?: string | null;
+  mndaTermType?: 'expires' | 'until_terminated' | null;
+  mndaTermYears?: string | null;
+  confidentialityType?: 'years' | 'perpetuity' | null;
+  confidentialityYears?: string | null;
+  governingLaw?: string | null;
+  jurisdiction?: string | null;
+  modifications?: string | null;
+  party1Company?: string | null;
+  party1Name?: string | null;
+  party1Title?: string | null;
+  party1Address?: string | null;
+  party2Company?: string | null;
+  party2Name?: string | null;
+  party2Title?: string | null;
+  party2Address?: string | null;
+}
+
+export interface ChatResponse {
+  reply: string;
+  fields: NDAFields;
+}
+
+export async function sendChatMessage(messages: ChatMessage[]): Promise<ChatResponse> {
+  return apiFetch<ChatResponse>('/api/chat', {
+    method: 'POST',
+    body: JSON.stringify({ messages }),
+  });
+}
