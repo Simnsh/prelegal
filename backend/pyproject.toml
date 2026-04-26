@@ -1,0 +1,16 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Prelegal backend API"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "bcrypt>=5.0.0",
+    "fastapi>=0.136.1",
+    "litellm>=1.83.0",
+    "pydantic-settings>=2.14.0",
+    "pydantic[email]>=2.13.3",
+    "python-jose[cryptography]>=3.5.0",
+    "sqlalchemy>=2.0.49",
+    "uvicorn[standard]>=0.46.0",
+]
